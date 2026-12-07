@@ -1,0 +1,13 @@
+cancer: n=569 d=30 pos=0.37
+  done (20s)
+heart: n=303 d=13 pos=0.46
+  done (30s)
+diabetes: n=768 d=8 pos=0.35
+  done (53s)
+spambase: n=4601 d=57 pos=0.39
+  done (161s)
+phoneme: n=5404 d=5 pos=0.29
+  done (247s)
+magic: n=19020 d=10 pos=0.35
+  done (350s)
+total 352s

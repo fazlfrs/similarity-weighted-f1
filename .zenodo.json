@@ -1,0 +1,28 @@
+{
+  "title": "Similarity-Weighted F1: One Vote per Case in Model Evaluation: code, research log and results",
+  "upload_type": "software",
+  "description": "Code, Colab notebooks, the dated research log with every protocol and its expected outcomes, per-seed results, model-level scores and figures accompanying the paper \"Similarity-Weighted F1: One Vote per Case in Model Evaluation\". Code and notebooks: MIT License. Results, research log, figures and documentation: CC BY 4.0.",
+  "creators": [
+    {
+      "name": "Balouchzahi, Fazlourrahman",
+      "affiliation": "Universidad Nacional Autónoma de México (UNAM), Instituto de Investigaciones en Matemáticas Aplicadas y Sistemas (IIMAS)"
+    },
+    {
+      "name": "Sidorov, Grigori",
+      "affiliation": "Instituto Politécnico Nacional (IPN), Centro de Investigación en Computación (CIC)"
+    },
+    {
+      "name": "Batyrshin, Ildar",
+      "affiliation": "Instituto Politécnico Nacional (IPN), Centro de Investigación en Computación (CIC)"
+    }
+  ],
+  "keywords": [
+    "evaluation metric",
+    "F1 score",
+    "near-duplicate",
+    "train-test overlap",
+    "similarity weighting"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0.0"
+}

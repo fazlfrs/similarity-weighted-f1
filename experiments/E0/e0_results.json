@@ -1,0 +1,92 @@
+[
+ {
+  "test": "identity similarity = traditional P/R/F1/acc",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "same-class similarity = balanced accuracy",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "same-group similarity = mean of group accuracies",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "tiny width = traditional scores",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "huge width = traditional scores",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "whole test set duplicated 3x: SW scores unchanged",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "item + 1 exact copies hold <= 1 vote",
+  "passed": true,
+  "detail": "0.045"
+ },
+ {
+  "test": "item + 5 exact copies hold <= 1 vote",
+  "passed": true,
+  "detail": "0.127"
+ },
+ {
+  "test": "item + 50 exact copies hold <= 1 vote",
+  "passed": true,
+  "detail": "0.618"
+ },
+ {
+  "test": "scores in [0,1] at width 0.1",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "scores in [0,1] at width 0.5",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "scores in [0,1] at width 1",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "scores in [0,1] at width 2",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "scores in [0,1] at width 5",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "combined lam=1 = plain SW weights",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "combined lam=0 = class-aware weights",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "combined lam=0.5 between the two",
+  "passed": true,
+  "detail": ""
+ },
+ {
+  "test": "1 <= N_eff <= n, N_eff(equal)=n",
+  "passed": true,
+  "detail": "N_eff=56.6 of 60"
+ }
+]

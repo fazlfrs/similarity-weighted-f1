@@ -1,0 +1,9 @@
+__pycache__/
+.DS_Store
+*.npz
+code/experiments/results/
+code/pilot_tabular/results/
+code/experiments/data/*
+!code/experiments/data/README.md
+code/pilot_tabular/data/*
+!code/pilot_tabular/data/README.md

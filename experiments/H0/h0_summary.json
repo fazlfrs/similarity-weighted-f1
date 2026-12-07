@@ -1,0 +1,69 @@
+{
+ "out": {
+  "T4": {
+   "0.0": [
+    -0.06729767404556034,
+    -0.07275675623897862,
+    -0.06237508864098527
+   ],
+   "1.0": [
+    -0.04173888357876219,
+    -0.04706497616652925,
+    -0.03686386395930021
+   ],
+   "2.0": [
+    -0.02377186773027846,
+    -0.029158519409200827,
+    -0.01872590405824909
+   ],
+   "4.0": [
+    -0.0001722141593867521,
+    -0.005882082196292869,
+    0.00526739033350558
+   ],
+   "trad_gap_max": 0.0,
+   "corr_h_bayes": 0.7430956839423428
+  },
+  "T5": {
+   "corrected": [
+    0.9804487145911083,
+    0.9682929510311691,
+    0.992903245344046
+   ],
+   "uncorrected": [
+    11.708273383670328,
+    11.531034647690882,
+    11.895662944922746
+   ]
+  },
+  "T6b": [
+   0.0029345714737295026,
+   -0.006980556475957448,
+   0.013639987049642997
+  ],
+  "T7": {
+   "plain": [
+    0.045893457547131436,
+    0.043281475857705906,
+    0.0490155978585858
+   ],
+   "hard": [
+    0.07526294082834903,
+    0.07085136934276916,
+    0.08044419668429485
+   ]
+  }
+ },
+ "lines": [
+  "PASS T1 beta=0 equals plain SW: max diff 0.0e+00",
+  "PASS T2 bounds: all right 1.0, all wrong 0.0, random acc 0.813 f1 0.814",
+  "PASS T3 credit/penalty identity: 0.813368 vs 0.813368",
+  "FAIL T4 hard-right model above easy-right model: 0/20 seeds at beta=2; gap H-E: beta 0 -0.067, beta 1 -0.042, beta 2 -0.024, beta 4 -0.000; plain accuracy gap 0.000; corr(h, Bayes hardness) 0.74",
+  "PASS T5 minority/majority mean hardness: corrected 0.98, uncorrected 11.71",
+  "PASS T6a item + exact copies hold <= g_i <= 1+beta: largest total 0.562 (cap 3)",
+  "PASS T6b padded subset weight share, SW-H vs SW: relative difference mean +0.003, range [-0.039, +0.072] (count share 0.20 -> 0.50)",
+  "INFO T7 flipped labels (5% of items): weight share plain SW 0.046, SW-H 0.075"
+ ],
+ "beta": 2.0,
+ "mult": 0.4
+}

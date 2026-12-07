@@ -1,0 +1,112 @@
+qsar-biodeg: n=1055 d=41 pos=0.34
+  done (63s)
+kc1: n=2109 d=21 pos=0.15
+  done (136s)
+ozone-level-8hr: n=2534 d=72 pos=0.06
+  done (325s)
+blood-transfusion: n=748 d=4 pos=0.24
+  done (343s)
+{
+ "I1": {
+  "acc_rankgain": [
+   10.1,
+   9.21875,
+   11.0375
+  ],
+  "cut_swh": [
+   6.175,
+   5.3,
+   7.13125
+  ],
+  "cut_plain": [
+   6.3,
+   5.65,
+   6.96875
+  ],
+  "swh_minus_plain": [
+   -0.125,
+   -1.1,
+   1.05
+  ],
+  "per_dataset": {
+   "blood-transfusion": 7.575,
+   "kc1": 4.9,
+   "ozone-level-8hr": 5.45,
+   "qsar-biodeg": 6.775
+  }
+ },
+ "I2": {
+  "dense": [
+   0.015393741271662657,
+   0.0013202463140443382,
+   0.030539576132574933
+  ],
+  "random": [
+   0.09041591901315814,
+   0.07377892439878493,
+   0.1068735443703366
+  ]
+ },
+ "I3": {
+  "blood-transfusion": 1.0385244326693888,
+  "kc1": 1.3820084871474767,
+  "ozone-level-8hr": 0.9889127326616926,
+  "qsar-biodeg": 0.9647247804987724
+ },
+ "I3_plain": {
+  "blood-transfusion": 1.3325196827731316,
+  "kc1": 2.871983385986593,
+  "ozone-level-8hr": 0.38939177688597987,
+  "qsar-biodeg": 0.4341451672019967
+ },
+ "I4": {
+  "blood-transfusion": 14,
+  "kc1": 20,
+  "ozone-level-8hr": 18,
+  "qsar-biodeg": 16
+ },
+ "I4_plain": {
+  "blood-transfusion": 2,
+  "kc1": 20,
+  "ozone-level-8hr": 0,
+  "qsar-biodeg": 0
+ },
+ "I5": {
+  "swh_minus_acc": [
+   -0.09168249982940134,
+   -0.11523213435530567,
+   -0.06891347500218754
+  ],
+  "plain_minus_acc": [
+   -0.021930419608136537,
+   -0.04094227660406214,
+   -0.004209966501557072
+  ],
+  "per_dataset": {
+   "blood-transfusion": -0.01179362109586812,
+   "kc1": -0.23868864733133438,
+   "ozone-level-8hr": -0.04465529899092214,
+   "qsar-biodeg": -0.07159243189948078
+  },
+  "agreement": {
+   "SW-H": 0.5729471398293756,
+   "accuracy": 0.664629639658777,
+   "plain SW": 0.6426992200506405,
+   "balanced accuracy": 0.75642440164828
+  }
+ },
+ "I6": {
+  "blood-transfusion": 1.0297844626085324,
+  "kc1": 0.9935327067293755,
+  "ozone-level-8hr": 1.0317052858109856,
+  "qsar-biodeg": 1.030107725525552
+ },
+ "predictions": {
+  "I1": false,
+  "I2": true,
+  "I3": false,
+  "I4": false,
+  "I5": false,
+  "I6": true
+ }
+}

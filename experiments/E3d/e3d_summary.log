@@ -1,0 +1,44 @@
+                                SW 0.4  ...  combined 0.4
+E1 d2 · concept                  -0.10  ...         -0.11
+E1 d2 · cov100                    0.16  ...          0.26
+E1 d2 · cov50                     0.15  ...          0.24
+E1 d2 · label20                  -0.11  ...         -0.20
+E1 d2 · label80                  -0.04  ...          0.02
+E1 d8 · concept                  -0.10  ...         -0.10
+E1 d8 · cov100                    0.28  ...          0.32
+E1 d8 · cov50                     0.34  ...          0.38
+E1 d8 · label20                   0.01  ...          0.02
+E1 d8 · label80                  -0.06  ...         -0.07
+pilot cancer · high_smoothness    0.22  ...          0.21
+pilot cancer · high_texture       0.29  ...          0.32
+pilot heart · hungarian           0.23  ...          0.18
+pilot heart · switzerland         0.08  ...          0.08
+pilot heart · va                 -0.14  ...         -0.14
+
+[15 rows x 6 columns]
+       SW 0.4  class-aware SW 0.4  ...  class-aware SW 1.0  combined 0.4
+mean     0.08               0.107  ...               0.104         0.095
+worst   -0.14              -0.166  ...              -0.255        -0.202
+best     0.34               0.427  ...               0.412         0.382
+
+[3 rows x 6 columns]
+pilots        SW 0.4  class-aware SW 0.4  ...  class-aware SW 1.0  combined 0.4
+mean    0.135               0.108  ...               0.226         0.133
+worst  -0.140              -0.129  ...               0.065        -0.137
+
+[2 rows x 6 columns]
+E1 d2 · concept SW 0.4: -0.10 [-0.27, +0.09] | class-aware SW 0.4: -0.08 [-0.27, +0.13] | balanced: +0.07 [-0.05, +0.20]
+E1 d2 · cov100 SW 0.4: +0.16 [+0.02, +0.31] | class-aware SW 0.4: +0.35 [+0.18, +0.52] | balanced: +0.08 [-0.03, +0.19]
+E1 d2 · cov50 SW 0.4: +0.15 [+0.01, +0.30] | class-aware SW 0.4: +0.31 [+0.15, +0.48] | balanced: +0.08 [-0.02, +0.19]
+E1 d2 · label20 SW 0.4: -0.11 [-0.29, +0.08] | class-aware SW 0.4: -0.17 [-0.40, +0.07] | balanced: -0.05 [-0.26, +0.15]
+E1 d2 · label80 SW 0.4: -0.04 [-0.15, +0.07] | class-aware SW 0.4: +0.03 [-0.13, +0.19] | balanced: -0.01 [-0.19, +0.17]
+E1 d8 · concept SW 0.4: -0.10 [-0.27, +0.04] | class-aware SW 0.4: -0.11 [-0.28, +0.05] | balanced: +0.01 [-0.11, +0.13]
+E1 d8 · cov100 SW 0.4: +0.28 [+0.16, +0.40] | class-aware SW 0.4: +0.37 [+0.27, +0.49] | balanced: -0.05 [-0.18, +0.09]
+E1 d8 · cov50 SW 0.4: +0.34 [+0.23, +0.46] | class-aware SW 0.4: +0.43 [+0.32, +0.54] | balanced: -0.03 [-0.17, +0.12]
+E1 d8 · label20 SW 0.4: +0.01 [-0.12, +0.13] | class-aware SW 0.4: +0.01 [-0.11, +0.12] | balanced: -0.03 [-0.19, +0.15]
+E1 d8 · label80 SW 0.4: -0.06 [-0.16, +0.04] | class-aware SW 0.4: -0.07 [-0.19, +0.04] | balanced: -0.01 [-0.16, +0.13]
+pilot cancer · high_smoothness SW 0.4: +0.22 [+0.15, +0.30] | class-aware SW 0.4: +0.20 [+0.11, +0.29] | balanced: +0.25 [+0.16, +0.33]
+pilot cancer · high_texture SW 0.4: +0.29 [+0.20, +0.37] | class-aware SW 0.4: +0.33 [+0.23, +0.43] | balanced: +0.43 [+0.35, +0.50]
+pilot heart · hungarian SW 0.4: +0.23 [+0.11, +0.36] | class-aware SW 0.4: +0.05 [-0.07, +0.19] | balanced: -0.15 [-0.22, -0.08]
+pilot heart · switzerland SW 0.4: +0.08 [-0.01, +0.17] | class-aware SW 0.4: +0.08 [-0.00, +0.17] | balanced: +0.54 [+0.50, +0.59]
+pilot heart · va SW 0.4: -0.14 [-0.23, -0.04] | class-aware SW 0.4: -0.13 [-0.23, -0.03] | balanced: +0.44 [+0.38, +0.49]

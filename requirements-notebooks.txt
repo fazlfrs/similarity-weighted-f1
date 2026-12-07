@@ -1,0 +1,9 @@
+# Google Colab with a T4 GPU (image notebooks); versions as provided by Colab at run time
+torch
+torchvision
+timm
+open_clip_torch
+wilds
+huggingface_hub
+scikit-learn
+pillow

@@ -1,0 +1,279 @@
+{
+ "out": {
+  "T4_A_2d": {
+   "plain SW 0.4": {
+    "gap": [
+     -0.06862426578471872,
+     -0.08242592296998334,
+     -0.056431524088240634
+    ],
+    "wins": 0
+   },
+   "hardness only": {
+    "gap": [
+     0.04572399041998882,
+     0.04412947608637316,
+     0.047245747937128074
+    ],
+    "wins": 20
+   },
+   "H0 (w 0.4 x hard)": {
+    "gap": [
+     -0.022803878952630148,
+     -0.033779295575908856,
+     -0.012593258540089209
+    ],
+    "wins": 4
+   },
+   "two-kernel 0.02med linear": {
+    "gap": [
+     0.03094059618725766,
+     0.02689891571960214,
+     0.03519048362161011
+    ],
+    "wins": 20
+   },
+   "two-kernel 0.01med linear": {
+    "gap": [
+     0.041357780141214176,
+     0.038943816213259944,
+     0.043790266765638096
+    ],
+    "wins": 20
+   },
+   "two-kernel 0.05med linear": {
+    "gap": [
+     0.002093900453005276,
+     -0.004214374380774394,
+     0.009013118654462578
+    ],
+    "wins": 10
+   },
+   "two-kernel 0.5nn10 linear": {
+    "gap": [
+     -0.003097414389087999,
+     -0.009873786561449835,
+     0.004411873896046764
+    ],
+    "wins": 7
+   },
+   "two-kernel 0.02med boundary": {
+    "gap": [
+     0.05835485367593749,
+     0.05433935541390315,
+     0.06268550894414202
+    ],
+    "wins": 20
+   }
+  },
+  "T4_B_8d": {
+   "plain SW 0.4": {
+    "gap": [
+     -0.028684563539794483,
+     -0.03676735937688655,
+     -0.020891310039128076
+    ],
+    "wins": 0
+   },
+   "hardness only": {
+    "gap": [
+     0.03231346191518093,
+     0.02847805818868118,
+     0.03583594018601551
+    ],
+    "wins": 20
+   },
+   "H0 (w 0.4 x hard)": {
+    "gap": [
+     0.0010240924593538313,
+     -0.009102404884518415,
+     0.010791344770227161
+    ],
+    "wins": 10
+   },
+   "two-kernel 0.02med linear": {
+    "gap": [
+     0.0323134634210458,
+     0.028478059392360595,
+     0.035835941151120564
+    ],
+    "wins": 20
+   },
+   "two-kernel 0.01med linear": {
+    "gap": [
+     0.032313461915170136,
+     0.028478058188670073,
+     0.03583594018600444
+    ],
+    "wins": 20
+   },
+   "two-kernel 0.05med linear": {
+    "gap": [
+     0.03234035687830671,
+     0.028493721759155054,
+     0.035870370286902736
+    ],
+    "wins": 20
+   },
+   "two-kernel 0.5nn10 linear": {
+    "gap": [
+     0.01891185044363476,
+     0.005663548222443512,
+     0.03227578686511675
+    ],
+    "wins": 16
+   },
+   "two-kernel 0.02med boundary": {
+    "gap": [
+     0.038121722514611885,
+     0.03328942334540719,
+     0.04277084528415917
+    ],
+    "wins": 20
+   }
+  },
+  "T6b_A_2d": {
+   "plain SW 0.4": [
+    0.4813833479329772,
+    0.4687191054627093,
+    0.4929897596821475
+   ],
+   "two-kernel 0.02med": [
+    0.2849097144306252,
+    0.2820532345408282,
+    0.2881184832259827
+   ],
+   "two-kernel 0.01med": [
+    0.3344509032671777,
+    0.33107069784700977,
+    0.3383833986453802
+   ],
+   "two-kernel 0.05med": [
+    0.3432853493526345,
+    0.33928602970137134,
+    0.34751816712117606
+   ],
+   "two-kernel 0.5nn10": [
+    0.33161418732831893,
+    0.3275524569003039,
+    0.335894985291385
+   ]
+  },
+  "T6b_B_8d": {
+   "plain SW 0.4": [
+    0.4928525193150789,
+    0.4874709919462661,
+    0.49810668977700134
+   ],
+   "two-kernel 0.02med": [
+    0.22926909806014623,
+    0.22782328998320783,
+    0.23066100466292494
+   ],
+   "two-kernel 0.01med": [
+    0.3112589461613933,
+    0.3080846821866408,
+    0.31431295756902705
+   ],
+   "two-kernel 0.05med": [
+    0.203997588645164,
+    0.20300348871922266,
+    0.2049845118964927
+   ],
+   "two-kernel 0.5nn10": [
+    0.348594744966575,
+    0.3435859867797066,
+    0.3536356438453374
+   ]
+  },
+  "T5": [
+   0.9816183672707883,
+   0.9713058224185662,
+   0.9915065648082731
+  ],
+  "T7_A_2d": {
+   "copy_only": [
+    0.05069581556568897,
+    0.049687315716369744,
+    0.05170473763854267
+   ],
+   "linear": [
+    0.07571529054091762,
+    0.07404941857270031,
+    0.0774565959913612
+   ],
+   "boundary": [
+    0.05100891970735703,
+    0.04997494769348553,
+    0.05198015897125383
+   ]
+  },
+  "T8_A_2d": [
+   0.27798182963671997,
+   0.2746108977435953,
+   0.28179303376776643
+  ],
+  "T7_B_8d": {
+   "copy_only": [
+    0.0500000000742819,
+    0.050000000001702495,
+    0.05000000020952358
+   ],
+   "linear": [
+    0.06701501819855406,
+    0.06452906594537561,
+    0.06937602550118759
+   ],
+   "boundary": [
+    0.05064836314855416,
+    0.05022964238457705,
+    0.05109025403264706
+   ]
+  },
+  "T8_B_8d": [
+   1.4857398649370522e-09,
+   3.418858017384397e-11,
+   4.190617884740344e-09
+  ]
+ },
+ "lines": [
+  "PASS T4 separation, world A_2d: 20/20 seeds, gap H-E +0.031",
+  "INFO   A_2d plain SW 0.4                     gap -0.069  H>E 0/20",
+  "INFO   A_2d hardness only                    gap +0.046  H>E 20/20",
+  "INFO   A_2d H0 (w 0.4 x hard)                gap -0.023  H>E 4/20",
+  "INFO   A_2d two-kernel 0.02med linear        gap +0.031  H>E 20/20",
+  "INFO   A_2d two-kernel 0.01med linear        gap +0.041  H>E 20/20",
+  "INFO   A_2d two-kernel 0.05med linear        gap +0.002  H>E 10/20",
+  "INFO   A_2d two-kernel 0.5nn10 linear        gap -0.003  H>E 7/20",
+  "INFO   A_2d two-kernel 0.02med boundary      gap +0.058  H>E 20/20",
+  "PASS T4 separation, world B_8d: 20/20 seeds, gap H-E +0.032",
+  "INFO   B_8d plain SW 0.4                     gap -0.029  H>E 0/20",
+  "INFO   B_8d hardness only                    gap +0.032  H>E 20/20",
+  "INFO   B_8d H0 (w 0.4 x hard)                gap +0.001  H>E 10/20",
+  "INFO   B_8d two-kernel 0.02med linear        gap +0.032  H>E 20/20",
+  "INFO   B_8d two-kernel 0.01med linear        gap +0.032  H>E 20/20",
+  "INFO   B_8d two-kernel 0.05med linear        gap +0.032  H>E 20/20",
+  "INFO   B_8d two-kernel 0.5nn10 linear        gap +0.019  H>E 16/20",
+  "INFO   B_8d two-kernel 0.02med boundary      gap +0.038  H>E 20/20",
+  "PASS T6a item + exact copies hold <= 1+beta: largest total 1.319",
+  "PASS T6b padded share, world A_2d: 0.285 (count 0.50, ideal 0.20)",
+  "INFO   A_2d plain SW 0.4           padded share 0.481",
+  "INFO   A_2d two-kernel 0.02med     padded share 0.285",
+  "INFO   A_2d two-kernel 0.01med     padded share 0.334",
+  "INFO   A_2d two-kernel 0.05med     padded share 0.343",
+  "INFO   A_2d two-kernel 0.5nn10     padded share 0.332",
+  "PASS T6b padded share, world B_8d: 0.229 (count 0.50, ideal 0.20)",
+  "INFO   B_8d plain SW 0.4           padded share 0.493",
+  "INFO   B_8d two-kernel 0.02med     padded share 0.229",
+  "INFO   B_8d two-kernel 0.01med     padded share 0.311",
+  "INFO   B_8d two-kernel 0.05med     padded share 0.204",
+  "INFO   B_8d two-kernel 0.5nn10     padded share 0.349",
+  "PASS T5 minority/majority mean hardness: 0.98",
+  "PASS T7 label noise, boundary variant, world A_2d: flipped share: copy weights 0.051, linear 0.076, boundary 0.051",
+  "INFO T8 A_2d: mean |copy weight - 1| on a clean test 0.278",
+  "PASS T7 label noise, boundary variant, world B_8d: flipped share: copy weights 0.050, linear 0.067, boundary 0.051",
+  "INFO T8 B_8d: mean |copy weight - 1| on a clean test 0.000"
+ ],
+ "beta": 2.0,
+ "primary": "0.02med"
+}

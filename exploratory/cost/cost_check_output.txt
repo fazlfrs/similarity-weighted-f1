@@ -1,0 +1,2 @@
+n 10885, d 21; median distance 0.7s; exact weights 0.7s; radius search 0.3s; max |w_exact - w_radius| 1.45e-04; mean neighbours within 5 widths 57.4
+(laptop CPU, run on 2026-12-07)

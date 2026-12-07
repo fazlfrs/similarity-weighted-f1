@@ -1,0 +1,35 @@
+cff-version: 1.2.0
+message: "If you use this code or these results, please cite the paper."
+title: "Similarity-Weighted F1: One Vote per Case in Model Evaluation: code, research log and results"
+version: 1.0.0
+license:
+  - MIT
+  - CC-BY-4.0
+authors:
+  - family-names: "Balouchzahi"
+    given-names: "Fazlourrahman"
+    affiliation: "Universidad Nacional Autónoma de México (UNAM), Instituto de Investigaciones en Matemáticas Aplicadas y Sistemas (IIMAS)"
+  - family-names: "Sidorov"
+    given-names: "Grigori"
+    affiliation: "Instituto Politécnico Nacional (IPN), Centro de Investigación en Computación (CIC)"
+  - family-names: "Batyrshin"
+    given-names: "Ildar"
+    affiliation: "Instituto Politécnico Nacional (IPN), Centro de Investigación en Computación (CIC)"
+keywords:
+  - "evaluation metric"
+  - "F1 score"
+  - "near-duplicate"
+  - "train-test overlap"
+  - "similarity weighting"
+preferred-citation:
+  type: article
+  status: submitted
+  title: "Similarity-Weighted F1: One Vote per Case in Model Evaluation"
+  authors:
+    - family-names: "Balouchzahi"
+      given-names: "Fazlourrahman"
+    - family-names: "Sidorov"
+      given-names: "Grigori"
+    - family-names: "Batyrshin"
+      given-names: "Ildar"
+  year: 2026

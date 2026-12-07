@@ -1,0 +1,1 @@
+{"short_c": ["pixels8_lr_n5000", "pixels8_lr_n50000", "colourhist_lr_n50000"], "short_w": ["pixels16_lr", "colourhist_lr", "border_colourhist_lr", "centre_colourhist_lr"], "rare": [1, 2]}

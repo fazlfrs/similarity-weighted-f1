@@ -1,0 +1,46 @@
+cifar seed 0
+cifar seed 1
+cifar seed 2
+cifar seed 3
+cifar seed 4
+cifar seed 5
+cifar seed 6
+cifar seed 7
+cifar seed 8
+cifar seed 9
+cifar seed 10
+cifar seed 11
+cifar seed 12
+cifar seed 13
+cifar seed 14
+cifar seed 15
+cifar seed 16
+cifar seed 17
+cifar seed 18
+cifar seed 19
+waterbirds seed 0
+waterbirds seed 1
+waterbirds seed 2
+waterbirds seed 3
+waterbirds seed 4
+waterbirds seed 5
+waterbirds seed 6
+waterbirds seed 7
+waterbirds seed 8
+waterbirds seed 9
+waterbirds seed 10
+waterbirds seed 11
+waterbirds seed 12
+waterbirds seed 13
+waterbirds seed 14
+waterbirds seed 15
+waterbirds seed 16
+waterbirds seed 17
+waterbirds seed 18
+waterbirds seed 19
+Traceback (most recent call last):
+  File "[local path]", line 157, in <module>
+    main(*sys.argv[1:4])
+  File "[local path]", line 135, in main
+    p, t3 = 'dinov2 SW-H', S['cifar']['dinov2 SW-H']['targeted_x3']
+KeyError: 'targeted_x3'

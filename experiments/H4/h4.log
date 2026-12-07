@@ -1,0 +1,97 @@
+toy {'A': {'T4_wins': {'L': 20, 'B': 20, 'RB': 20, 'RC': 20, 'MB': 20}, 'noise_ratio': {'L': 1.4935215006613263, 'B': 1.0061761338322361, 'RB': 1.0061761338322361, 'RC': 1.3801393356901837, 'MB': 1.0061761338322361}}, 'B': {'T4_wins': {'L': 20, 'B': 20, 'RB': 20, 'RC': 20, 'MB': 20}, 'noise_ratio': {'L': 1.34030036197988, 'B': 1.0129672614661804, 'RB': 1.0129672614661804, 'RC': 1.2557867000683518, 'MB': 1.0129672614661804}}}
+cifar noise {'L': 1.0692061011085339, 'B': 0.7937664799736908, 'RB': 0.9586457244035075, 'RC': 1.1778495558687385, 'MB': 1.0257977932286253}
+pairs cancer (18s)
+pairs heart (29s)
+pairs diabetes (45s)
+pairs spambase (115s)
+pairs phoneme (162s)
+pairs magic (227s)
+pairs images (231s)
+copies cancer
+copies heart
+copies diabetes
+copies spambase
+copies phoneme
+copies magic
+cifar seed 0
+cifar seed 1
+cifar seed 2
+cifar seed 3
+cifar seed 4
+cifar seed 5
+cifar seed 6
+cifar seed 7
+cifar seed 8
+cifar seed 9
+cifar seed 10
+cifar seed 11
+cifar seed 12
+cifar seed 13
+cifar seed 14
+cifar seed 15
+cifar seed 16
+cifar seed 17
+cifar seed 18
+cifar seed 19
+waterbirds seed 0
+waterbirds seed 1
+waterbirds seed 2
+waterbirds seed 3
+waterbirds seed 4
+waterbirds seed 5
+waterbirds seed 6
+waterbirds seed 7
+waterbirds seed 8
+waterbirds seed 9
+waterbirds seed 10
+waterbirds seed 11
+waterbirds seed 12
+waterbirds seed 13
+waterbirds seed 14
+waterbirds seed 15
+waterbirds seed 16
+waterbirds seed 17
+waterbirds seed 18
+waterbirds seed 19
+
+L: criteria {'C-a': True, 'C-b': False, 'C-c': True, 'C-d': True, 'C-e': True, 'C-f': True}
+   S1 wins {'cancer': 20, 'cifar': 20, 'diabetes': 20, 'heart': 20, 'magic': 20, 'phoneme': 20, 'spambase': 20, 'waterbirds': 20}
+   S2 diff vs accuracy: tabular +0.076 [+0.064, +0.088]  cifar +0.000  waterbirds +0.006
+   noise ratio A 1.49 B 1.34 CIFAR 1.07
+   copy cut tab 6.65  cifar 2.80 of 3.70
+   class ratio [1.03, 1.03, 1.02, 1.06, 1.02, 1.04] wb 0.98
+   (descriptive) Waterbirds gain pooled +0.146  worst group +0.121
+
+B: criteria {'C-a': True, 'C-b': True, 'C-c': False, 'C-d': True, 'C-e': True, 'C-f': True}
+   S1 wins {'cancer': 20, 'cifar': 0, 'diabetes': 20, 'heart': 20, 'magic': 20, 'phoneme': 20, 'spambase': 20, 'waterbirds': 20}
+   S2 diff vs accuracy: tabular +0.034 [+0.024, +0.044]  cifar -0.007  waterbirds +0.001
+   noise ratio A 1.01 B 1.01 CIFAR 0.79
+   copy cut tab 6.29  cifar 2.60 of 3.70
+   class ratio [1.02, 1.02, 1.0, 1.0, 1.07, 1.03] wb 0.97
+   (descriptive) Waterbirds gain pooled +0.140  worst group +0.095
+
+RB: criteria {'C-a': True, 'C-b': True, 'C-c': True, 'C-d': True, 'C-e': True, 'C-f': True}
+   S1 wins {'cancer': 20, 'cifar': 20, 'diabetes': 20, 'heart': 20, 'magic': 20, 'phoneme': 20, 'spambase': 20, 'waterbirds': 20}
+   S2 diff vs accuracy: tabular +0.034 [+0.024, +0.044]  cifar +0.003  waterbirds +0.001
+   noise ratio A 1.01 B 1.01 CIFAR 0.96
+   copy cut tab 6.29  cifar 2.85 of 3.70
+   class ratio [1.02, 1.02, 1.0, 1.0, 1.07, 1.03] wb 0.97
+   (descriptive) Waterbirds gain pooled +0.140  worst group +0.095
+
+RC: criteria {'C-a': True, 'C-b': False, 'C-c': True, 'C-d': True, 'C-e': True, 'C-f': True}
+   S1 wins {'cancer': 20, 'cifar': 20, 'diabetes': 20, 'heart': 20, 'magic': 20, 'phoneme': 20, 'spambase': 20, 'waterbirds': 20}
+   S2 diff vs accuracy: tabular +0.072 [+0.060, +0.085]  cifar +0.005  waterbirds +0.006
+   noise ratio A 1.38 B 1.26 CIFAR 1.18
+   copy cut tab 6.62  cifar 2.95 of 3.70
+   class ratio [1.03, 1.04, 1.01, 1.04, 1.04, 1.04] wb 0.97
+   (descriptive) Waterbirds gain pooled +0.179  worst group +0.163
+
+MB: criteria {'C-a': True, 'C-b': True, 'C-c': True, 'C-d': True, 'C-e': True, 'C-f': True}
+   S1 wins {'cancer': 20, 'cifar': 20, 'diabetes': 20, 'heart': 20, 'magic': 20, 'phoneme': 20, 'spambase': 20, 'waterbirds': 20}
+   S2 diff vs accuracy: tabular +0.034 [+0.024, +0.044]  cifar +0.001  waterbirds +0.001
+   noise ratio A 1.01 B 1.01 CIFAR 1.03
+   copy cut tab 6.29  cifar 2.80 of 3.70
+   class ratio [1.02, 1.02, 1.0, 1.0, 1.07, 1.03] wb 0.97
+   (descriptive) Waterbirds gain pooled +0.140  worst group +0.095
+
+DECISION: RB
