@@ -1,6 +1,6 @@
 # Similarity-Weighted F1: code, research log and results
 
-Release accompanying the paper *Similarity-Weighted F1: One Vote per Case in Model Evaluation* by Fazlourrahman Balouchzahi, Grigori Sidorov and Ildar Batyrshin (submitted to Neurocomputing).
+Release accompanying the paper *Similarity-Weighted F1: One Vote per Case in Model Evaluation* by Fazlourrahman Balouchzahi, Grigori Sidorov and Ildar Batyrshin.
 
 Similarity-Weighted F1 (SW-F1) gives each test item a weight inversely proportional to its summed similarity to the test set, so that an item and its near-copies share one vote. The core implementation is `code/experiments/sw_metrics.py`.
 
