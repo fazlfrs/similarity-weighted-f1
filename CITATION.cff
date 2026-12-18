@@ -23,7 +23,7 @@ keywords:
   - "similarity weighting"
 preferred-citation:
   type: article
-  status: submitted
+  status: preprint
   title: "Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation"
   authors:
     - family-names: "Balouchzahi"
@@ -33,3 +33,6 @@ preferred-citation:
     - family-names: "Batyrshin"
       given-names: "Ildar"
   year: 2026
+  journal: "arXiv preprint arXiv:2612.26974"
+  doi: "10.48550/arXiv.2612.26974"
+  url: "https://arxiv.org/abs/2612.26974"

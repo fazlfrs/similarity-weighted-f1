@@ -1,6 +1,6 @@
 # Similarity Weighted F1: code, research log and results
 
-Release accompanying the paper *Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation* by Fazlourrahman Balouchzahi, Grigori Sidorov and Ildar Batyrshin.
+Release accompanying the paper *Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation* by Fazlourrahman Balouchzahi, Grigori Sidorov and Ildar Batyrshin. The paper is on arXiv: https://arxiv.org/abs/2612.26974
 
 Similarity Weighted F1 (SW-F1) gives each test item a weight inversely proportional to its summed similarity to the test set, so that an item and its near-copies share one vote. The core implementation is `code/experiments/sw_metrics.py`.
 
@@ -62,3 +62,18 @@ Results are means over 20 seeds with 95% bootstrap intervals over seeds. The ana
 - Code (`code/`) and notebooks (`notebooks/`): MIT License, see `LICENSE`.
 - Results, research log, figures and documentation (`experiments/`, `exploratory/`, `research_log.md`, `figures/` and the README files): Creative Commons Attribution 4.0 International (CC BY 4.0), see `LICENSE-CC-BY-4.0.md`.
 - The data sets used to produce the results keep their own licences and are not redistributed here.
+
+## Citation
+
+```bibtex
+@misc{balouchzahi2026similarity,
+  title         = {Similarity Weighted {F1}: How Similarity between Objects Affects Model Evaluation},
+  author        = {Balouchzahi, Fazlourrahman and Sidorov, Grigori and Batyrshin, Ildar},
+  year          = {2026},
+  eprint        = {2612.26974},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.CL},
+  doi           = {10.48550/arXiv.2612.26974},
+  url           = {https://arxiv.org/abs/2612.26974}
+}
+```
