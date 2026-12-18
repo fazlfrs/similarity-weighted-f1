@@ -8,6 +8,6 @@ You are free to share and adapt this material for any purpose, including commerc
 
 Full legal code: https://creativecommons.org/licenses/by/4.0/legalcode
 
-Please credit the material by citing the paper: F. Balouchzahi, G. Sidorov, I. Batyrshin, "Similarity-Weighted F1: One Vote per Case in Model Evaluation".
+Please credit the material by citing the paper: F. Balouchzahi, G. Sidorov, I. Batyrshin, "Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation".
 
 The code in `code/` and `notebooks/` is licensed separately under the MIT License (see `LICENSE`). The public data sets used to produce the results keep their own licences and are not redistributed here.

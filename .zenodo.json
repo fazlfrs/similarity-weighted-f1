@@ -1,7 +1,7 @@
 {
-  "title": "Similarity-Weighted F1: One Vote per Case in Model Evaluation: code, research log and results",
+  "title": "Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation: code, research log and results",
   "upload_type": "software",
-  "description": "Code, Colab notebooks, the dated research log with every protocol and its expected outcomes, per-seed results, model-level scores and figures accompanying the paper \"Similarity-Weighted F1: One Vote per Case in Model Evaluation\". Code and notebooks: MIT License. Results, research log, figures and documentation: CC BY 4.0.",
+  "description": "Code, Colab notebooks, the dated research log with every protocol and its expected outcomes, per-seed results, model-level scores and figures accompanying the paper \"Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation\". Code and notebooks: MIT License. Results, research log, figures and documentation: CC BY 4.0.",
   "creators": [
     {
       "name": "Balouchzahi, Fazlourrahman",

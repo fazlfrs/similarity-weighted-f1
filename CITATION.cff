@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this code or these results, please cite the paper."
-title: "Similarity-Weighted F1: One Vote per Case in Model Evaluation: code, research log and results"
+title: "Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation: code, research log and results"
 version: 1.0.0
 license:
   - MIT
@@ -24,7 +24,7 @@ keywords:
 preferred-citation:
   type: article
   status: submitted
-  title: "Similarity-Weighted F1: One Vote per Case in Model Evaluation"
+  title: "Similarity Weighted F1: How Similarity between Objects Affects Model Evaluation"
   authors:
     - family-names: "Balouchzahi"
       given-names: "Fazlourrahman"
